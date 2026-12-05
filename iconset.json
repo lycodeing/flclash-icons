@@ -1,0 +1,13 @@
+{
+  "name": "Proxy Icons",
+  "icons": [
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/lycodeing/flclash-icons/main/icons/proxy.svg"
+    },
+    {
+      "name": "Proxy PNG",
+      "url": "https://raw.githubusercontent.com/lycodeing/flclash-icons/main/icons/proxy.png"
+    }
+  ]
+}

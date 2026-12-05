@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="cs" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="45%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="cl" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ca" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 盾牌主体 -->
+  <path d="M128 20 L218 58 Q222 60 222 66 L222 128
+           Q222 198 128 236 Q34 198 34 128 L34 66
+           Q34 60 38 58 Z"
+        fill="url(#cs)"/>
+
+  <!-- 左上高光 -->
+  <path d="M128 20 L218 58 Q222 60 222 66 L222 128
+           Q222 198 128 236 Q34 198 34 128 L34 66
+           Q34 60 38 58 Z"
+        fill="url(#cl)"/>
+
+  <!-- 内描边：增加精致度 -->
+  <path d="M128 34 L206 67 Q209 68.5 209 73 L209 128
+           Q209 188 128 222 Q47 188 47 128 L47 73
+           Q47 68.5 50 67 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.28"/>
+
+  <!-- 双向箭头 -->
+  <g fill="none" stroke="url(#ca)" stroke-width="11"
+     stroke-linecap="round" stroke-linejoin="round">
+    <!-- 上：向右 -->
+    <path d="M98 110 L98 98 Q98 88 108 88 L146 88"/>
+    <path d="M132 74 L156 88 L132 102"/>
+    <!-- 下：向左 -->
+    <path d="M158 146 L158 158 Q158 168 148 168 L110 168"/>
+    <path d="M124 154 L100 168 L124 182"/>
+  </g>
+</svg>

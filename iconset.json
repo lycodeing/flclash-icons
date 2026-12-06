@@ -8,6 +8,14 @@
     {
       "name": "Proxy PNG",
       "url": "https://raw.githubusercontent.com/lycodeing/flclash-icons/main/icons/proxy.png"
+    },
+    {
+      "name": "Proxy 512",
+      "url": "https://raw.githubusercontent.com/lycodeing/flclash-icons/main/icons/proxy-512.png"
+    },
+    {
+      "name": "Proxy 128",
+      "url": "https://raw.githubusercontent.com/lycodeing/flclash-icons/main/icons/proxy-128.png"
     }
   ]
 }
